@@ -4,6 +4,7 @@ Programming
 --------------
 
 The programming of overlays is very easy. You can put your overlay into the package 'platypus3000.analyticstools.overlays', where already some preimplemented ones are. 
+
 1. Create a subclass of LocalOverlay.java (Platypus3000/src/main/java/platypus3000/analyticstools/LocalOverlay.java)
 
 1. Fetch the colors you want to use in the constructor
