@@ -6,4 +6,4 @@ However a simulation without output is quite useless, therefore the part visuali
 
 * Simulation
 * Visualisation
-* 
+* [Analytics Tools](https://github.com/SwarmRoboticResearch/platypus3000/wiki/Analytics-Tools)
