@@ -5,7 +5,9 @@ Programming
 
 The programming of overlays is very easy. You can put your overlay into the package 'platypus3000.analyticstools.overlays', where already some preimplemented ones are. 
 1. Create a subclass of LocalOverlay.java (Platypus3000/src/main/java/platypus3000/analyticstools/LocalOverlay.java)
+
 1. Fetch the colors you want to use in the constructor
+
 1. Implement the methods drawBackground(PGraphics pGraphics, ColorInterface robot) and drawForeground(PGraphics pGraphicsForeground)
 
 <pre>
@@ -23,17 +25,20 @@ public class UselessOverlay extends LocalOverlay {
         this.color = getColor(name);
     }
 
-    //Draws 
+    //Draws something onto the background or adds/sets the color of the robot
     @Override
     public void drawBackground(PGraphics pGraphicsBackground, ColorInterface robot) {
         robot.addColor(ourDynamicColor.getColor()); //Color the robot. This can only be done in this method.
     }
 
+    //Draws something onto the foreground. Cannot set color of the robot
     @Override
     protected void drawForeground(PGraphics pGraphics) {
        //Use PGraphics to draw something. Take a look at processing (there are a lot of tutorials and its very easy)
        pGrahics.fill(ourDynamicColor.getColor()); //Set the drawing color
        pGraphics.line(0, 0, 1, 0); //A line pointing into the front of the robot
+       //The coordinate system is transformed to the viewpoint of the robot.
+       //(0,0) is the middlepoint of the robot and (1,0) one meter in front of its nose.
     }
 }
 </pre>
