@@ -20,12 +20,6 @@ public class UselessOverlay extends LocalOverlay {
         ourDynamicColor = getColor("Our Color")
     }
 
-    public VectorOverlay(RobotController controller, String name, Vec2 drawnVector){
-        super(controller, name);
-        this.drawnVector = drawnVector;
-        this.color = getColor(name);
-    }
-
     //Draws something onto the background or adds/sets the color of the robot
     @Override
     public void drawBackground(PGraphics pGraphicsBackground, ColorInterface robot) {
