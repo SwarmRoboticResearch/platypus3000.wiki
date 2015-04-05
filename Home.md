@@ -18,6 +18,6 @@ The main features of the Platypus3000 are the following:
 We describe the basic simulation in <a href=./Simulation>Simulation</a>, the GUI in <a href=./Visualisation>Visualisation</a>, the overlay system in Sec.~\ref{sec:sim:overlay} and the basic programming of robot controller and algorithms in Sec.~\ref{sec:sim:ctrl}.
 
 <p>
-<img src="./figures/Platypus3000-Screenshot.png" alt"Simulator Screenshot">
+<img src="./figures/Platypus3000-Screenshot.png" alt="Simulator Screenshot">
 A screenshot of the simulator
 </p>
