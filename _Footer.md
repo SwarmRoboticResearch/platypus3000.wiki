@@ -1,0 +1,1 @@
+We have only very little time to keep all the documentation up to date. If you find any inconsistencies, please do not hesitate to write an email to "platypus3000 [at] dserv01.de". These emails are handled low-priority and thus do not annoy us (meaning you can also write us about little stuff) but may take some days to be answered.
