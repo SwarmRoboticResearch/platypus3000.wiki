@@ -56,7 +56,7 @@ If there are different overlays active which color the robots, each overlay only
 
 Own overlays can be implemented by extending the abstract <em>LocalOverlay</em> class.
 It requires the implementation of a foreground and a background drawing loop, which can be left empty if not needed.
-The coordinate system is local as described in Sec.~\ref{sec:preliminaries:model:vm}.
+The coordinate system is local.
 A simple overlay which tracks a vector and visualizes it by a line can be implemented as follows:
 
 <pre>
@@ -77,7 +77,7 @@ public class VectorAsLineOverlay extends LocalOverlay {
 
   @Override
   protected void drawForeground(PGraphics pGraphics) {
-    if(drawnVector != null && drawnVector.lengthSquared() &gt 0) { //check vector
+    if(drawnVector != null && drawnVector.lengthSquared() &gt; 0) { //check vector
       pGraphics.stroke(color.getColor()); //set stroke color
       pGraphics.line(0,0, drawnVector.x, drawnVector.y); //draw line
     }
