@@ -16,28 +16,32 @@ It is not only difficult to infer global behavior out of local behavior but also
 
 The overlay system allows a look not only into a single robots states but gives an overview over the whole swarm to quickly identify errors, that can barely be found with a normal debugger. The main idea is to dynamically visualize the state of the swarm robots, e.g. by drawing different forces as arrows on top of the robots or by colorizing the robots to symbolize different states.
 
-A simple GUI (see Fig.~\ref{fig:gui}) allows the configuration of those overlays.
+A simple GUI (see Figure 1) allows the configuration of those overlays.
 In the GUI the overlays can be individually activated for all robots or only the select robots and the colors can be changed. The colors are either picket automatically from a predefined palette (The schemes on <a href="http://colorbrewer2.org/">http://colorbrewer2.org/</a> by Cynthia Brewer proved to be very helpful.) or are assigned manually in the robot controllers. Most of the figures in this thesis were created by activating an appropriate set of overlays and printing the visualization to a file.
 
 <p>
 <img src="./figures/discretecoloroverlay.png" alt="discretecoloroverlay.png" width = "200">
 </br>
+
 Figure 2a: Discrete color overlay
 </p>
 <p>
 <img src="./figures/fadingcoloroverlay.png" alt="fadingcoloroverlay.png" width="200">
+
 Figure 2b: Fading color overlay
 </p>
 <p>
 <img src="./figures/vectoroverlay.png" alt="vectoroverlay.png" width = "200">
+
 Figure 2c: Vector overlay
 </p>
 <p>
 <img src="./figures/multivectoroverlay.png" alt="multivectoroverlay.png" width = "200">
+
 Figure 2d: Multi vector overlay
 </p>
 <p>
-<img src="./figures/multiring.png" alt = "multiring.png" width="200">
+<img src="./figures/multiring.png" alt = "multiring.png" width="50">
 Figure 2e: If multiple color overlays are active, they are split into rings
 </p>
 
@@ -87,7 +91,7 @@ There are not only robot specific overlays but also global overlays, with access
 They can for example be used to calculate and visualize global metrics or algorithms.
 <p>
 	<img src="./figures/simulatorwindows.png" alt = "simulatorwindows.png">
-	The visualization and the other elements are each executed in a separate window.
+	Figure 3: The visualization and the other elements are each executed in a separate window.
 </p>
 
 
