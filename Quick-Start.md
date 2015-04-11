@@ -18,8 +18,8 @@ you can open a visualisation of the simulator. Because you haven't any robot yet
 When you now have a simulator environment you can create robots in it by
 <pre>Robot ourNewRobot = sim.createRobot(x,y,orientation)</pre>
 where <i>x,y</i> (float) are the global coordinates in meter the robot is placed at and <i>orientation</i> (float) is the orientation in radian the robot has.
-If you want, you can also give the robot a name and/or and specific id as additional parameters. If these parameters are omited, the simulator will do this for you. The id has of course to be unique, otherwise a exception is thrown.
-If you now open the visualisation, you will be able to see the robots. If you click on them, you can steer the selected robot by pressing the left mouse button.
+If you want, you can also give the robot a name and/or and specific id as additional parameters. If these parameters are omited, the simulator will do this for you. The id has of course to be unique, otherwise an exception is thrown.
+If you now open the visualisation, you will be able to see the robots. If you click on them, you can steer the selected robot by pressing the right mouse button.
 
 3. Control a robot
 -------------------------------------
